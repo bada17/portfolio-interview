@@ -59,7 +59,7 @@
 
 ## 이 저장소
 
-- **살아 있는 폴더** — `C:\Users\dbqke\portfolio-interview`
+- **살아 있는 폴더** — `C:\Users\dbqke\work\3_personal\portfolio-interview`
 - **브랜치** — `main`
 - 파일은 `index.html` 하나. 질문을 고치려면 `<script>` 안의
   `BASIC` · `EXP` · `PERSON` · `SPEC` 배열만 건드리면 된다. 화면은 그 배열을 읽어 그린다.

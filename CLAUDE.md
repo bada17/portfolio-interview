@@ -27,7 +27,7 @@ Claude Code 는 `CLAUDE.md`, Codex 는 `AGENTS.md` 를 폴더를 열 때 자동�
 
 ## 이 저장소 — `portfolio-interview`
 
-- **살아 있는 폴더** — `C:\Users\dbqke\portfolio-interview` — 이 폴더가 최신이다.
+- **살아 있는 폴더** — `C:\Users\dbqke\work\3_personal\portfolio-interview` — 이 폴더가 최신이다.
 - **브랜치** — `main`. 깃허브 페이지가 `main` 을 그대로 낸다.
 - **파일은 `index.html` 하나다.** 빌드도 의존성도 없다. 새 파일을 만들기 전에
   이 한 파일 안에 넣을 자리가 정말 없는지 먼저 본다.
